@@ -36,6 +36,10 @@ used. Please
 * Google/Android - https://support.google.com/families/answer/6286986?hl=en&co=GENIE.Platform%3DDesktop&oco=1
 * Microsoft Windows - https://account.microsoft.com/family/windows/coldstart
 
+## Browser controls
+
+* [Kidsplorer](https://kidsplorer.com/) — Windows browser for ages 6–12 that opens guardian-approved websites. Separate controls are needed for other browsers and applications.
+
 ## Social Media
 
 * YouTube - https://www.youtube.com/howyoutubeworks/user-settings/parental-controls/
